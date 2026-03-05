@@ -1,0 +1,6 @@
+@CsharpAPI_HostAddress = http://localhost:5098
+
+GET {{CsharpAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
